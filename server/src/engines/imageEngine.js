@@ -1,16 +1,17 @@
 import Anthropic from '@anthropic-ai/sdk';
-import { createRequire } from 'node:module';
+import eng from '@tesseract.js-data/eng';
+import hin from '@tesseract.js-data/hin';
+import kan from '@tesseract.js-data/kan';
 import path from 'node:path';
 import sharp from 'sharp';
 import Tesseract from 'tesseract.js';
 import { z } from 'zod';
 import { config } from '../config.js';
 
-const require = createRequire(import.meta.url);
 const localOcrLanguages = {
-  en: require('@tesseract.js-data/eng'),
-  hi: require('@tesseract.js-data/hin'),
-  kn: require('@tesseract.js-data/kan'),
+  en: eng,
+  hi: hin,
+  kn: kan,
 };
 let localOcrWorker;
 let localOcrLanguage;
