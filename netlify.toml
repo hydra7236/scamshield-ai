@@ -5,7 +5,7 @@ publish = "client/dist"
 [build.environment]
 NODE_VERSION = "20"
 CORS_ORIGIN = "https://strong-raindrop-ca3ff1.netlify.app"
-DATABASE_PATH = "/tmp/scamshield.sqlite"
+DATABASE_PATH = ":memory:"
 HISTORY_ENABLED = "false"
 
 [functions]
