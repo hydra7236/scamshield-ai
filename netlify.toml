@@ -1,9 +1,22 @@
 [build]
-command = "npm ci --prefix client --no-audit --no-fund && npm run build --prefix client"
+command = "npm ci --no-audit --no-fund && npm ci --prefix client --no-audit --no-fund && npm ci --prefix server --no-audit --no-fund && npm run build --prefix client"
 publish = "client/dist"
 
 [build.environment]
 NODE_VERSION = "20"
+CORS_ORIGIN = "https://strong-raindrop-ca3ff1.netlify.app"
+DATABASE_PATH = "/tmp/scamshield.sqlite"
+HISTORY_ENABLED = "false"
+
+[functions]
+directory = "netlify/functions"
+node_bundler = "esbuild"
+
+[[redirects]]
+from = "/api/*"
+to = "/.netlify/functions/api/:splat"
+status = 200
+force = true
 
 [[redirects]]
 from = "/*"
