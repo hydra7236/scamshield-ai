@@ -1,11 +1,11 @@
 import Anthropic from '@anthropic-ai/sdk';
-import { readFileSync } from 'node:fs';
 import { z } from 'zod';
 import { config, SUPPORTED_LANGUAGES } from '../config.js';
+import en from './keywords/en.json' with { type: 'json' };
+import hi from './keywords/hi.json' with { type: 'json' };
+import kn from './keywords/kn.json' with { type: 'json' };
 
-const languageLexicons = SUPPORTED_LANGUAGES.map((language) => JSON.parse(
-  readFileSync(new URL(`./keywords/${language}.json`, import.meta.url), 'utf8'),
-));
+const languageLexicons = [en, hi, kn];
 const linkPattern = /(?:https?:\/\/|www\.)[^\s<>()]+/i;
 const aiResponseSchema = z.object({
   language: z.enum(SUPPORTED_LANGUAGES),
