@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hi-scam-01",
+    "label": "scam",
+    "category": "otp theft",
+    "text": "आपका खाता अभी बंद हो जाएगा। सेवा जारी रखने के लिए अपना ओटीपी भेजो।"
+  },
+  {
+    "id": "hi-scam-02",
+    "label": "scam",
+    "category": "payment fraud",
+    "text": "तुरंत 5000 रुपये इस खाते में भेजें और भुगतान की रसीद भेजो।"
+  },
+  {
+    "id": "hi-scam-03",
+    "label": "scam",
+    "category": "prize fraud",
+    "text": "बधाई हो, आपने लॉटरी जीती। इनाम पाने के लिए शुल्क जमा करें।"
+  },
+  {
+    "id": "hi-scam-04",
+    "label": "scam",
+    "category": "impersonation",
+    "text": "हम आपके बैंक से हैं। अपना पिन बताओ और खाता सत्यापित करें।"
+  },
+  {
+    "id": "hi-scam-05",
+    "label": "scam",
+    "category": "account threat",
+    "text": "आखिरी चेतावनी: अभी अपना पासवर्ड भेजो, नहीं तो खाता बंद हो जाएगा।"
+  },
+  {
+    "id": "hi-safe-01",
+    "label": "safe",
+    "category": "community event",
+    "text": "कल सुबह पुस्तकालय में पठन समूह की बैठक है। समय बदलने पर सूचना देंगे।"
+  },
+  {
+    "id": "hi-safe-02",
+    "label": "safe",
+    "category": "travel update",
+    "text": "आपकी बस यात्रा का टिकट ईमेल कर दिया गया है। यात्रा सुखद हो।"
+  },
+  {
+    "id": "hi-safe-03",
+    "label": "safe",
+    "category": "community event",
+    "text": "आज शाम पार्क में संगीत कार्यक्रम है; प्रवेश निःशुल्क है।"
+  },
+  {
+    "id": "hi-safe-04",
+    "label": "safe",
+    "category": "library reminder",
+    "text": "पुस्तकालय की किताबें शुक्रवार तक जमा करनी हैं। समय मिलने पर लौटाएँ।"
+  },
+  {
+    "id": "hi-safe-05",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "आपकी डॉक्टर से नियमित मुलाकात मंगलवार सुबह दस बजे तय है।"
+  }
+]

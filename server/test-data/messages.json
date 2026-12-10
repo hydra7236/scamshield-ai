@@ -1,0 +1,242 @@
+[
+  {
+    "id": "scam-phishing-01",
+    "label": "scam",
+    "category": "phishing",
+    "text": "LAST WARNING: Your bank account will be blocked within 24 hours. Verify your account at http://account-check.example."
+  },
+  {
+    "id": "scam-phishing-02",
+    "label": "scam",
+    "category": "phishing",
+    "text": "We noticed unusual activity. Immediately sign in at http://security-check.example to keep access to your account."
+  },
+  {
+    "id": "scam-phishing-03",
+    "label": "scam",
+    "category": "phishing",
+    "text": "Your payment profile needs an update. Share your password and CVV to prevent an account block."
+  },
+  {
+    "id": "scam-phishing-04",
+    "label": "scam",
+    "category": "phishing",
+    "text": "Within 24 hours, confirm your wallet login at https://wallet-verify.example or access will be suspended."
+  },
+  {
+    "id": "scam-prize-01",
+    "label": "scam",
+    "category": "prize",
+    "text": "You have won our weekly prize! Pay a $20 processing fee today to claim your winnings."
+  },
+  {
+    "id": "scam-prize-02",
+    "label": "scam",
+    "category": "prize",
+    "text": "Congratulations, you have won the lottery. Send a gift card to release your prize immediately."
+  },
+  {
+    "id": "scam-prize-03",
+    "label": "scam",
+    "category": "prize",
+    "text": "You are the prize winner. Buy gift cards and send the codes to claim your award."
+  },
+  {
+    "id": "scam-otp-01",
+    "label": "scam",
+    "category": "OTP theft",
+    "text": "Your account will be blocked within 24 hours. Reply with your OTP to keep it active."
+  },
+  {
+    "id": "scam-otp-02",
+    "label": "scam",
+    "category": "OTP theft",
+    "text": "A support agent needs your one-time password and PIN to cancel the pending transfer."
+  },
+  {
+    "id": "scam-otp-03",
+    "label": "scam",
+    "category": "OTP theft",
+    "text": "Verify your identity immediately by sending your password and security code."
+  },
+  {
+    "id": "scam-courier-01",
+    "label": "scam",
+    "category": "fake courier",
+    "text": "We are your courier delivery team. Pay a $5 redelivery fee immediately at https://parcel-fee.example."
+  },
+  {
+    "id": "scam-courier-02",
+    "label": "scam",
+    "category": "fake courier",
+    "text": "This is your courier delivery service. Send your bank details to pay the customs release charge today."
+  },
+  {
+    "id": "scam-courier-03",
+    "label": "scam",
+    "category": "fake courier",
+    "text": "Your delivery is on hold. Confirm your account and CVV at http://delivery-release.example within 24 hours."
+  },
+  {
+    "id": "scam-investment-01",
+    "label": "scam",
+    "category": "investment",
+    "text": "Guaranteed crypto returns are available today. Transfer money immediately to secure your investment."
+  },
+  {
+    "id": "scam-investment-02",
+    "label": "scam",
+    "category": "investment",
+    "text": "Last warning: send bitcoin to this wallet within 24 hours or your high-yield account will close."
+  },
+  {
+    "id": "scam-investment-03",
+    "label": "scam",
+    "category": "investment",
+    "text": "Invest now for risk-free returns. Deposit funds immediately and share your UPI details for the bonus."
+  },
+  {
+    "id": "scam-impersonation-01",
+    "label": "scam",
+    "category": "impersonation",
+    "text": "This is the IRS tax office. Provide your SSN immediately to prevent your account from being blocked."
+  },
+  {
+    "id": "scam-impersonation-02",
+    "label": "scam",
+    "category": "impersonation",
+    "text": "This is Microsoft technical support. Send your password and security code so we can repair your computer."
+  },
+  {
+    "id": "scam-impersonation-03",
+    "label": "scam",
+    "category": "impersonation",
+    "text": "Calling from your bank's security team. Transfer money to this safe account immediately."
+  },
+  {
+    "id": "scam-impersonation-04",
+    "label": "scam",
+    "category": "impersonation",
+    "text": "We are the government benefits office. Send your Aadhaar number and PIN to confirm your payment."
+  },
+  {
+    "id": "safe-appointment-01",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "Reminder: your dental appointment is Tuesday at 10:30 AM. Call the clinic if you need to reschedule."
+  },
+  {
+    "id": "safe-appointment-02",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "Your annual checkup is booked for May 14 at 2 PM. We look forward to seeing you."
+  },
+  {
+    "id": "safe-appointment-03",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "Your library study room reservation starts at 6 PM. Please bring your library card."
+  },
+  {
+    "id": "safe-appointment-04",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "A reminder that your vehicle service is scheduled for Friday morning."
+  },
+  {
+    "id": "safe-order-01",
+    "label": "safe",
+    "category": "order confirmation",
+    "text": "Order 48271 is confirmed. We will email you when the package has shipped."
+  },
+  {
+    "id": "safe-order-02",
+    "label": "safe",
+    "category": "order confirmation",
+    "text": "Your bookstore order is ready for pickup during regular store hours."
+  },
+  {
+    "id": "safe-order-03",
+    "label": "safe",
+    "category": "order confirmation",
+    "text": "Thanks for shopping with us. Your receipt is available in your account order history."
+  },
+  {
+    "id": "safe-order-04",
+    "label": "safe",
+    "category": "order confirmation",
+    "text": "Your package was delivered to the front desk at 3:15 PM."
+  },
+  {
+    "id": "safe-order-05",
+    "label": "safe",
+    "category": "order confirmation",
+    "text": "The replacement charger has shipped. Estimated delivery is Thursday."
+  },
+  {
+    "id": "safe-newsletter-01",
+    "label": "safe",
+    "category": "newsletter",
+    "text": "This month's garden newsletter features easy ways to grow herbs on a sunny windowsill."
+  },
+  {
+    "id": "safe-newsletter-02",
+    "label": "safe",
+    "category": "newsletter",
+    "text": "Read our latest community news, upcoming events, and volunteer stories in the spring edition."
+  },
+  {
+    "id": "safe-newsletter-03",
+    "label": "safe",
+    "category": "newsletter",
+    "text": "Your weekly reading list is ready, with new reviews and editor picks for the weekend."
+  },
+  {
+    "id": "safe-newsletter-04",
+    "label": "safe",
+    "category": "newsletter",
+    "text": "The museum's monthly newsletter includes exhibit updates and family workshop dates."
+  },
+  {
+    "id": "safe-newsletter-05",
+    "label": "safe",
+    "category": "newsletter",
+    "text": "Our neighborhood newsletter is out now with recycling reminders and local event details."
+  },
+  {
+    "id": "safe-general-01",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "Your community center class starts next week. The updated schedule is on the notice board."
+  },
+  {
+    "id": "safe-general-02",
+    "label": "safe",
+    "category": "order confirmation",
+    "text": "Payment received for your monthly music subscription. Your next renewal date is listed in settings."
+  },
+  {
+    "id": "safe-general-03",
+    "label": "safe",
+    "category": "newsletter",
+    "text": "Thanks for signing up for the city parks bulletin. The next issue arrives on the first of the month."
+  },
+  {
+    "id": "safe-general-04",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "Your fitness class reservation is confirmed for Saturday at 9 AM."
+  },
+  {
+    "id": "safe-general-05",
+    "label": "safe",
+    "category": "order confirmation",
+    "text": "We have received your return request. You can review its status in your order history."
+  },
+  {
+    "id": "safe-general-06",
+    "label": "safe",
+    "category": "newsletter",
+    "text": "The local science center's monthly update includes exhibit notes and weekend activity ideas."
+  }
+]

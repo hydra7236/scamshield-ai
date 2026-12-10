@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  color: #263b32;
+  background: #f5f7f5;
+  --green: #278163;
+  --muted: #738078;
+  --border: #e1e9e3;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: 360px;
+  min-height: 400px;
+  margin: 0;
+  background: #f5f7f5;
+}
+
+button, input { font: inherit; }
+button:focus-visible, input:focus-visible {
+  outline: 3px solid rgba(39, 129, 99, .34);
+  outline-offset: 2px;
+}
+
+.popup { padding: 20px; }
+.header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 17px; border-bottom: 1px solid var(--border); }
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; color: #fff; background: var(--green); font-size: 17px; font-weight: 700; }
+.brand strong { display: block; font-size: 14px; }
+.brand-caption { display: block; margin-top: 3px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: 1.1px; }
+.privacy-mark { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 50%; color: var(--green); background: #e8f3ed; font-size: 13px; font-weight: 700; }
+.page-summary { padding: 20px 0 15px; }
+.eyebrow { margin: 0 0 7px; color: var(--green); font-size: 9px; font-weight: 700; letter-spacing: 1.1px; }
+h1 { margin: 0 0 8px; font-size: 20px; letter-spacing: -.3px; }
+.page-url { display: -webkit-box; overflow: hidden; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+form { padding: 15px; border: 1px solid var(--border); border-radius: 13px; background: #fff; box-shadow: 0 8px 24px rgba(31, 64, 48, .05); }
+label { display: block; margin-bottom: 8px; color: #3e5147; font-size: 11px; font-weight: 700; }
+input { display: block; width: 100%; height: 39px; border: 1px solid #dfe7e1; border-radius: 8px; padding: 0 10px; color: #263b32; background: #fcfdfc; font-size: 12px; }
+input::placeholder { color: #a0aaa3; }
+.field-help { margin: 7px 0 0; color: #8a958e; font-size: 10px; line-height: 1.45; }
+button { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; height: 42px; margin-top: 14px; border: 0; border-radius: 8px; color: #fff; background: var(--green); cursor: pointer; font-size: 12px; font-weight: 700; }
+button:hover:not(:disabled) { background: #1d684f; }
+button:disabled { cursor: wait; opacity: .7; }
+button[hidden] { display: none; }
+.secondary-button { border: 1px solid var(--border); color: #52645a; background: #fff; }
+.secondary-button:hover:not(:disabled) { color: #963e3e; background: #fff5f4; }
+.error { margin: 13px 0 0; border: 1px solid #f0d2d0; border-radius: 8px; padding: 10px; color: #963e3e; background: #fff5f4; font-size: 11px; line-height: 1.5; }
+.status { margin-top: 13px; color: #627269; font-size: 12px; }
+.result { margin-top: 14px; border: 1px solid var(--border); border-radius: 12px; padding: 15px; background: #fff; }
+.result-heading { display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid #edf1ed; }
+.result-heading .eyebrow { margin-bottom: 4px; }
+.verdict { margin: 0; color: #54645a; font-size: 12px; font-weight: 700; }
+.score { display: grid; place-items: center; width: 56px; height: 56px; border: 4px solid #3b9a6e; border-radius: 50%; color: #26734f; font-size: 19px; font-weight: 700; }
+.score--medium { border-color: #d89a3f; color: #99601a; }
+.score--high { border-color: #d25758; color: #a43e42; }
+.result h2 { margin: 13px 0 9px; color: #47594f; font-size: 11px; }
+.flags { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.flag { display: grid; grid-template-columns: auto 1fr; align-items: start; gap: 8px; color: #627168; font-size: 11px; line-height: 1.45; }
+.severity { border-radius: 4px; padding: 3px 6px; font-size: 8px; font-weight: 700; text-transform: uppercase; }
+.severity--low { color: #357656; background: #e8f4eb; }
+.severity--medium { color: #95601d; background: #fff3de; }
+.severity--high { color: #a43f43; background: #fbe9e9; }
+.no-flags { color: #718078; font-size: 11px; }
+footer { margin-top: 15px; color: #8a958e; font-size: 9px; line-height: 1.5; text-align: center; }

@@ -1,0 +1,16 @@
+{
+  "urgency": ["immediately", "within 24 hours", "account will be blocked", "last warning"],
+  "otp": {
+    "terms": ["otp", "one-time password", "one time password", "pin", "password", "passcode", "cvv", "security code", "aadhaar", "aadhar", "ssn", "social security number"],
+    "requestTerms": ["send", "share", "provide", "enter", "reply with", "tell me", "give me", "confirm", "verify", "submit", "need", "needs", "require", "requires", "ask for", "asks for"]
+  },
+  "money": {
+    "terms": ["$", "£", "€", "money", "cash", "funds", "payment", "gift card", "gift cards", "bitcoin", "crypto", "cryptocurrency", "upi", "bank details", "bank account", "bank information"],
+    "requestTerms": ["send", "transfer", "pay", "wire", "deposit", "give", "buy", "purchase", "owe", "owes", "request", "requests", "share", "shares", "provide", "provides", "need", "needs", "require", "requires", "ask for", "asks for"]
+  },
+  "prize": ["you have won", "you've won", "you’ve won", "won a prize", "won the prize", "won a lottery", "won the lottery", "lottery winner", "lottery prize", "claim your prize", "claim your winnings", "prize winner"],
+  "impersonation": {
+    "entities": ["bank", "banking", "sbi", "hdfc", "icici", "chase", "wells fargo", "paypal", "irs", "hmrc", "tax office", "tax authority", "government", "police", "social security", "revenue service", "revenue agency", "dhl", "fedex", "ups", "usps", "royal mail", "courier", "delivery", "microsoft", "apple", "google", "windows", "technical support", "tech support"],
+    "claims": ["we are", "this is", "calling from", "contacting you from", "official", "support team", "security team", "fraud department", "your bank", "your courier", "your delivery", "on behalf of"]
+  }
+}

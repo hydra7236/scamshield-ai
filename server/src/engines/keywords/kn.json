@@ -1,0 +1,16 @@
+{
+  "urgency": ["ತಕ್ಷಣ", "ಈಗಲೇ", "ಕೂಡಲೇ", "ಕೊನೆಯ ಎಚ್ಚರಿಕೆ", "ಖಾತೆ ನಿರ್ಬಂಧಿಸಲಾಗುತ್ತದೆ", "takshana", "igale", "koodale", "koneya eccharike", "khate nirbandhisalaguttade"],
+  "otp": {
+    "terms": ["ಓಟಿಪಿ", "ಒನ್ ಟೈಮ್ ಪಾಸ್‌ವರ್ಡ್", "ಪಿನ್", "ಗುಪ್ತ ಸಂಖ್ಯೆ", "ಪಾಸ್‌ವರ್ಡ್", "otp", "one-time password", "one time password", "pin", "password"],
+    "requestTerms": ["ಕಳುಹಿಸಿ", "ಕಳುಹಿಸು", "ಹೇಳಿ", "ಹಂಚಿಕೊಳ್ಳಿ", "ನಮೂದಿಸಿ", "kaluhisi", "kaluhisu", "heli", "hanchikolli", "namoodisi", "send", "share", "reply with", "provide", "enter", "tell me", "give me", "verify"]
+  },
+  "money": {
+    "terms": ["ಹಣ", "ರೂಪಾಯಿ", "ಪಾವತಿ", "ಬ್ಯಾಂಕ್ ವಿವರ", "ಶುಲ್ಕ", "ಯುಪಿಐ", "hana", "rupayi", "pavati", "bank vivara", "shulka", "upi", "money", "cash", "funds", "gift card", "bitcoin"],
+    "requestTerms": ["ಕಳುಹಿಸಿ", "ಕಳುಹಿಸು", "ಪಾವತಿಸಿ", "ಜಮಾ ಮಾಡಿ", "ಕೊಳ್ಳಿ", "kaluhisi", "kaluhisu", "pavatisi", "jama madi", "send", "transfer", "pay", "deposit", "give", "buy", "share"]
+  },
+  "prize": ["ನೀವು ಬಹುಮಾನ ಗೆದ್ದಿದ್ದೀರಿ", "ಲಾಟರಿ ಗೆದ್ದಿದ್ದೀರಿ", "ಬಹುಮಾನ ಗೆದ್ದಿದ್ದೀರಿ", "ಬಹುಮಾನ ಪಡೆಯಲು", "neevu bahumana gediddiri", "lottery gediddiri", "bahumana gediddiri", "bahumana padeyalu", "you have won a prize", "you won the lottery"],
+  "impersonation": {
+    "entities": ["ಬ್ಯಾಂಕ್", "ಎಸ್‌ಬಿಐ", "ಎಚ್‌ಡಿಎಫ್‌ಸಿ", "ಪೊಲೀಸ್", "ಸರ್ಕಾರ", "ಆದಾಯ ತೆರಿಗೆ ಇಲಾಖೆ", "ಕೊರియర్", "ವಿತರಣೆ", "ತಾಂತ್ರಿಕ ಬೆಂಬಲ", "bank", "sbi", "hdfc", "police", "sarkara", "aaya terige ilakhe", "courier", "technical support"],
+    "claims": ["ನಾವು ನಿಮ್ಮ", "ಇದು ನಿಮ್ಮ", "ಪರವಾಗಿ", "ಅಧಿಕೃತ", "ಭದ್ರತಾ ತಂಡ", "naavu nimma", "idu nimma", "paravagi", "adhikruta", "bhadrata tanda", "we are", "this is", "calling from", "support team"]
+  }
+}

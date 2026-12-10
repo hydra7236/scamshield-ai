@@ -1,0 +1,16 @@
+{
+  "urgency": ["तुरंत", "तुरन्त", "अभी", "जल्दी", "आखिरी चेतावनी", "खाता बंद हो जाएगा", "turant", "abhi", "jaldi", "aakhri chetavani", "akhri chetavani", "khata band ho jayega"],
+  "otp": {
+    "terms": ["ओटीपी", "वन टाइम पासवर्ड", "पिन", "पासवर्ड", "गुप्त कोड", "otp", "one-time password", "one time password", "pin", "password", "gupt code"],
+    "requestTerms": ["भेजें", "भेजो", "बताएं", "बताओ", "साझा करें", "दें", "bhejo", "bheje", "bhejiye", "batao", "bataiye", "share karo", "bhej do", "send", "share", "reply with", "provide", "enter", "tell me", "give me", "verify"]
+  },
+  "money": {
+    "terms": ["रुपये", "पैसे", "रकम", "भुगतान", "बैंक विवरण", "शुल्क", "upi", "rupees", "paisa", "paise", "rakam", "bhugtan", "bank vivaran", "shulk", "money", "cash", "funds", "gift card", "bitcoin"],
+    "requestTerms": ["भेजें", "भेजो", "जमा करें", "भुगतान करें", "मांगें", "bhejo", "bheje", "jama karo", "bhugtan karo", "pay", "send", "transfer", "deposit", "give", "buy", "share"]
+  },
+  "prize": ["आपने इनाम जीता", "आपने लॉटरी जीती", "इनाम जीत गए", "पुरस्कार जीता", "इनाम पाने के लिए", "aapne inaam jeeta", "aapne lottery jeeti", "inaam jeet gaye", "puraskar jeeta", "inaam pane ke liye", "you have won a prize", "you won the lottery"],
+  "impersonation": {
+    "entities": ["बैंक", "एसबीआई", "एचडीएफसी", "पुलिस", "सरकार", "आयकर विभाग", "कूरियर", "डिलीवरी", "तकनीकी सहायता", "bank", "sbi", "hdfc", "police", "sarkar", "aaykar vibhag", "courier", "delivery", "technical support"],
+    "claims": ["हम हैं", "यह आपका", "की ओर से", "आधिकारिक", "सुरक्षा टीम", "हम बैंक से", "hum hain", "yah aapka", "ki or se", "adhikarik", "suraksha team", "hum bank se", "we are", "this is", "calling from", "support team"]
+  }
+}

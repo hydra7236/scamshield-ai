@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "ScamShield Link Check",
+  "version": "1.0.0",
+  "description": "Check a page or link URL for common scam warning signs.",
+  "minimum_chrome_version": "127",
+  "permissions": [
+    "activeTab",
+    "contextMenus"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Check with ScamShield",
+    "default_popup": "popup.html"
+  }
+}

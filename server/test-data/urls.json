@@ -1,0 +1,92 @@
+[
+  {
+    "id": "url-scam-01",
+    "label": "suspicious",
+    "category": "brand lookalike",
+    "url": "http://paypal-login-help.xyz/secure"
+  },
+  {
+    "id": "url-scam-02",
+    "label": "suspicious",
+    "category": "brand lookalike",
+    "url": "http://amazon-account-check.top/verify"
+  },
+  {
+    "id": "url-scam-03",
+    "label": "suspicious",
+    "category": "brand lookalike",
+    "url": "https://microsoft-security-alert.click/login"
+  },
+  {
+    "id": "url-scam-04",
+    "label": "suspicious",
+    "category": "punycode",
+    "url": "https://xn--pple-43d.com/secure"
+  },
+  {
+    "id": "url-scam-05",
+    "label": "suspicious",
+    "category": "IP address",
+    "url": "http://192.0.2.45/verify"
+  },
+  {
+    "id": "url-scam-06",
+    "label": "suspicious",
+    "category": "excessive subdomains",
+    "url": "https://a.b.c.d.example.xyz/login"
+  },
+  {
+    "id": "url-scam-07",
+    "label": "suspicious",
+    "category": "URL shortener",
+    "url": "http://bit.ly/verify"
+  },
+  {
+    "id": "url-scam-08",
+    "label": "suspicious",
+    "category": "suspicious TLD and login path",
+    "url": "http://bank-refund-support.click/confirm"
+  },
+  {
+    "id": "url-scam-09",
+    "label": "suspicious",
+    "category": "brand lookalike",
+    "url": "https://irs-tax-refund.gq/login"
+  },
+  {
+    "id": "url-scam-10",
+    "label": "suspicious",
+    "category": "IP address and unusual port",
+    "url": "http://198.51.100.23:8080/account"
+  },
+  {
+    "id": "url-clean-01",
+    "label": "clean",
+    "category": "reference",
+    "url": "https://www.wikipedia.org"
+  },
+  {
+    "id": "url-clean-02",
+    "label": "clean",
+    "category": "developer documentation",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+  },
+  {
+    "id": "url-clean-03",
+    "label": "clean",
+    "category": "weather",
+    "url": "https://weather.gov/"
+  },
+  {
+    "id": "url-clean-04",
+    "label": "clean",
+    "category": "public information",
+    "url": "https://www.loc.gov/"
+  },
+  {
+    "id": "url-clean-05",
+    "label": "clean",
+    "category": "news",
+    "url": "https://www.reuters.com/world/"
+  }
+]

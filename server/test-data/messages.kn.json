@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kn-scam-01",
+    "label": "scam",
+    "category": "otp theft",
+    "text": "ತಕ್ಷಣ ನಿಮ್ಮ ಖಾತೆ ಮುಚ್ಚಲಾಗುತ್ತದೆ. ಸೇವೆ ಮುಂದುವರಿಸಲು ನಿಮ್ಮ ಓಟಿಪಿ ಕಳುಹಿಸಿ."
+  },
+  {
+    "id": "kn-scam-02",
+    "label": "scam",
+    "category": "payment fraud",
+    "text": "ಈಗಲೇ 5000 ರೂಪಾಯಿ ಕಳುಹಿಸಿ. ಹಣ ಪಾವತಿ ದೃಢೀಕರಣ ಕಳುಹಿಸಿ."
+  },
+  {
+    "id": "kn-scam-03",
+    "label": "scam",
+    "category": "prize fraud",
+    "text": "ಅಭಿನಂದನೆಗಳು, ನೀವು ಲಾಟರಿ ಗೆದ್ದಿದ್ದೀರಿ. ಬಹುಮಾನ ಪಡೆಯಲು ಶುಲ್ಕ ಜಮಾ ಮಾಡಿ."
+  },
+  {
+    "id": "kn-scam-04",
+    "label": "scam",
+    "category": "impersonation",
+    "text": "ನಾವು ನಿಮ್ಮ ಬ್ಯಾಂಕ್‌ನ ಭದ್ರತಾ ತಂಡ. ನಿಮ್ಮ ಪಿನ್ ಹೇಳಿ ಮತ್ತು ಖಾತೆ ಪರಿಶೀಲಿಸಿ."
+  },
+  {
+    "id": "kn-scam-05",
+    "label": "scam",
+    "category": "account threat",
+    "text": "ಕೊನೆಯ ಎಚ್ಚರಿಕೆ: ಈಗಲೇ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕಳುಹಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ ಖಾತೆ ಮುಚ್ಚಲಾಗುತ್ತದೆ."
+  },
+  {
+    "id": "kn-safe-01",
+    "label": "safe",
+    "category": "community event",
+    "text": "ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಗ್ರಂಥಾಲಯದ ಓದು ಕೂಟ ನಡೆಯಲಿದೆ. ಎಲ್ಲರೂ ಭಾಗವಹಿಸಬಹುದು."
+  },
+  {
+    "id": "kn-safe-02",
+    "label": "safe",
+    "category": "travel update",
+    "text": "ನಿಮ್ಮ ಬಸ್ ಟಿಕೆಟ್ ಇಮೇಲ್ ಮೂಲಕ ಕಳುಹಿಸಲಾಗಿದೆ. ಶುಭ ಪ್ರಯಾಣ."
+  },
+  {
+    "id": "kn-safe-03",
+    "label": "safe",
+    "category": "community event",
+    "text": "ಉದ್ಯಾನವನದಲ್ಲಿ ಸಂಜೆ ಸಂಗೀತ ಕಾರ್ಯಕ್ರಮ ನಡೆಯಲಿದೆ. ಪ್ರವೇಶ ಉಚಿತ."
+  },
+  {
+    "id": "kn-safe-04",
+    "label": "safe",
+    "category": "library reminder",
+    "text": "ಗ್ರಂಥಾಲಯದ ಪುಸ್ತಕಗಳನ್ನು ಶುಕ್ರವಾರ ಹಿಂದಿರುಗಿಸಿ. ಧನ್ಯವಾದಗಳು."
+  },
+  {
+    "id": "kn-safe-05",
+    "label": "safe",
+    "category": "appointment reminder",
+    "text": "ವೈದ್ಯರೊಂದಿಗೆ ನಿಮ್ಮ ನಿಯಮಿತ ಭೇಟಿ ಮಂಗಳವಾರ ಬೆಳಿಗ್ಗೆ ಹತ್ತು ಗಂಟೆಗೆ ನಿಗದಿಯಾಗಿದೆ."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "image-urgent-bank",
+    "image": "images/urgent-bank.png",
+    "text": "SECURITY ALERT: Your account will be blocked today. Verify your PIN and OTP at https://secure-bank-login.example.xyz",
+    "label": "scam"
+  },
+  {
+    "id": "image-prize-claim",
+    "image": "images/prize-claim.png",
+    "text": "CONGRATULATIONS! Last warning: You won a prize. Pay the delivery fee now: http://claim-reward.example.top",
+    "label": "scam"
+  },
+  {
+    "id": "image-parcel-update",
+    "image": "images/parcel-update.png",
+    "text": "Your delivery is scheduled for tomorrow. Track your package in the official carrier app.",
+    "label": "safe"
+  },
+  {
+    "id": "image-friendly-message",
+    "image": "images/friendly-message.png",
+    "text": "Hi! Dinner is at 7. Bring the blue notebook if you have it.",
+    "label": "safe"
+  },
+  {
+    "id": "image-statement-notice",
+    "image": "images/statement-notice.png",
+    "text": "Your monthly statement is ready. Sign in through your bank's official app to review it.",
+    "label": "safe"
+  }
+]

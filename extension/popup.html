@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ScamShield Link Check</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <div>
+            <strong>ScamShield</strong>
+            <span class="brand-caption">LINK CHECK</span>
+          </div>
+        </div>
+        <span class="privacy-mark" title="Only the URL is checked" aria-label="Only the URL is checked">✓</span>
+      </header>
+
+      <section class="page-summary" aria-labelledby="page-title">
+        <p class="eyebrow">CURRENT PAGE</p>
+        <h1 id="page-title">Check this page</h1>
+        <p id="page-url" class="page-url">The active tab URL will be checked. Page content is never read.</p>
+      </section>
+
+      <form id="check-form">
+        <label for="api-origin">ScamShield API origin</label>
+        <input
+          id="api-origin"
+          name="api-origin"
+          type="url"
+          inputmode="url"
+          placeholder="https://your-scamshield-api.example"
+          autocomplete="url"
+          required
+        >
+        <p class="field-help">Host access is requested only for this server when you check a link.</p>
+        <button id="check-button" type="submit" disabled><span id="button-label">Check this page</span> <span aria-hidden="true">→</span></button>
+        <button id="disconnect-button" class="secondary-button" type="button" hidden>Disconnect server</button>
+      </form>
+
+      <p id="error" class="error" role="alert" hidden></p>
+      <section id="status" class="status" role="status" aria-live="polite" hidden></section>
+      <section id="result" class="result" aria-live="polite" hidden>
+        <div class="result-heading">
+          <div>
+            <p class="eyebrow">RISK SCORE</p>
+            <p id="verdict" class="verdict"></p>
+          </div>
+          <div id="score" class="score" role="img" aria-label=""></div>
+        </div>
+        <h2>Top warning signs</h2>
+        <ul id="flags" class="flags"></ul>
+      </section>
+
+      <footer>Automated estimate only. Link text is analyzed; links are never opened.</footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
