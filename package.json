@@ -9,6 +9,7 @@
     "concurrently": "^9.1.2"
   },
   "dependencies": {
+    "better-sqlite3": "^11.10.0",
     "serverless-http": "^4.0.0"
   }
 }

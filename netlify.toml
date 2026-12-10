@@ -11,6 +11,7 @@ HISTORY_ENABLED = "false"
 [functions]
 directory = "netlify/functions"
 node_bundler = "esbuild"
+external_node_modules = ["better-sqlite3"]
 
 [[redirects]]
 from = "/api/*"
